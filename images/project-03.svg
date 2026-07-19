@@ -1,0 +1,8 @@
+<svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="250" fill="#EEF1F6"/>
+  <polyline points="30,190 100,140 170,160 240,90 310,110 370,60" fill="none" stroke="#B9C7DE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="100" cy="140" r="6" fill="#8592A8"/>
+  <circle cx="240" cy="90" r="6" fill="#8592A8"/>
+  <circle cx="370" cy="60" r="6" fill="#8592A8"/>
+  <text x="200" y="245" font-family="Arial, sans-serif" font-size="12" fill="#8592A8" text-anchor="middle">Project Screenshot Placeholder</text>
+</svg>
